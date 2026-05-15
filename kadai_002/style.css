@@ -5,12 +5,18 @@ body {
 }
 
 /*ゲームの残り秒数が表示されるタイマーの領域*/
-/*現在のタイプ数*/
-.count,
-span#typeCount {
+
+.count {
   margin: 0;
   font-weight: bold;
   color: #888;
+}
+
+/*現在のタイプ数*/
+span#typeCount {
+  margin: 0;
+  font-weight: bold;
+  color: rgb(10, 118, 161);
 }
 
 /*テキストが表示される領域*/
